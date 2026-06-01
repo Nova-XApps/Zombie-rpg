@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  background: #1a1a2e;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+#game-container {
+  background: #16213e;
+  border-radius: 20px;
+  padding: 2rem;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.2);
+}
+h1 { text-align: center; color: #00f0ff; margin-bottom: 0.5rem; }
+#player-count {
+  text-align: center;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  color: #f5c542;
+}
+#stats-panel {
+  background: #0f3460;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.8;
+}
+.log {
+  background: #0a0a1a;
+  border-radius: 10px;
+  padding: 0.8rem;
+  height: 150px;
+  overflow-y: auto;
+  margin-bottom: 1.5rem;
+  font-family: monospace;
+  font-size: 0.95rem;
+  border: 1px solid #00f0ff44;
+}
+.actions, .lootbox-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+button {
+  background: #e94560;
+  border: none;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+button:hover { background: #ff6b7c; transform: scale(1.03); }
+.tier-buttons button {
+  background: #533483;
+}
+.tier-buttons button:hover { background: #7b5ea7; }
+#lootbox-result {
+  text-align: center;
+  margin: 0.8rem 0;
+  font-weight: bold;
+}
+.modal {
+  position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.8); display: flex; justify-content: center; align-items: center;
+}
+.modal-content {
+  background: #1a1a2e; padding: 2rem; border-radius: 20px; width: 90%; max-width: 400px;
+  position: relative; border: 2px solid #00f0ff;
+}
+.close {
+  position: absolute; right: 15px; top: 10px; font-size: 2rem; cursor: pointer; color: #e94560;
+}
+#inv-list { list-style: none; padding: 0; }
+#inv-list li { padding: 5px 0; border-bottom: 1px solid #333; }
