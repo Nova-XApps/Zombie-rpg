@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Zombie Slayer - Loot Box Ascension</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <h1>🧟 Zombie Slayer</h1>
+    <div id="player-count">🌍 Players survived: <span id="count">...</span></div>
+    <div id="stats-panel">
+      <div><strong id="player-name"></strong> | Lv <span id="level">1</span></div>
+      <div>❤️ HP <span id="hp">100</span>/<span id="max-hp">100</span></div>
+      <div>⚔️ ATK <span id="atk">5</span> | 🪙 Coins: <span id="coins">50</span></div>
+      <div>⚔️ Weapon: <span id="weapon-name">Rusty Knife</span> (<span id="weapon-tier">Common</span>)</div>
+      <div>XP: <span id="xp">0</span>/<span id="xp-next">20</span></div>
+    </div>
+    <div id="log" class="log"></div>
+    <div class="actions">
+      <button id="fight-btn">⚔️ Fight Zombie</button>
+      <button id="rest-btn">💤 Rest (+20% HP)</button>
+      <button id="inventory-btn">🎒 Inventory</button>
+    </div>
+    <div class="lootbox-section">
+      <h3>🎁 Buy Loot Box</h3>
+      <div class="tier-buttons" id="tier-buttons"></div>
+      <div id="lootbox-result"></div>
+    </div>
+    <div id="inventory-modal" class="modal" style="display:none;">
+      <div class="modal-content">
+        <span class="close" id="close-inv">&times;</span>
+        <h3>🎒 Your Loot</h3>
+        <ul id="inv-list"></ul>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
